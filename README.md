@@ -75,13 +75,13 @@ Traditional agricultural AI analyses leaf colour and canopy reflectance, which o
 
 | Metric | Score |
 |---|---|
-| Test Accuracy (250 held-out samples) | **89.6%** |
-| Macro F1 (equal weight across all 3 classes) | **0.89** |
+| Test Accuracy (250 held-out samples) | **93.6%** |
+| Macro F1 (equal weight across all 3 classes) | **0.93** |
 | 5-Fold CV Accuracy | **92.9% ± 0.4%** |
 | 5-Fold CV Macro F1 | **92.6% ± 0.4%** |
-| Moderate Stress Recall (early warning class) | **81.2%** |
+| Moderate Stress Recall (early warning class) | **85.9%** |
 
-**Key result:** The system flags **81% of moderate stress cases** before they become visible crop failures. Low cross-validation standard deviation (0.004) confirms the model generalises rather than memorises.
+**Key result:** The system flags **86% of moderate stress cases** before they become visible crop failures. Low cross-validation standard deviation (0.004) confirms the model generalises rather than memorises.
 
 ---
 
